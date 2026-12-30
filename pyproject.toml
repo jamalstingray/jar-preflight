@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jar-preflight"
+version = "0.1.0"
+description = "Check a Paper or Bukkit plugin directory before starting the server."
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0.2,<7"]
+license = "MIT"
+readme = "README.md"
+
+[project.scripts]
+jar-preflight = "jar_preflight:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.setuptools]
+py-modules = ["jar_preflight"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
