@@ -19,14 +19,18 @@ LuckPerms requirement, then repeat the command. The tool never changes the folde
 
 ## Install
 
-Requires Python 3.10 or newer. From a checkout, preferably inside a virtual environment:
+Use Python 3.10 or newer in a virtual environment. Install the
+[0.1.0 release](https://github.com/jamalstingray/jar-preflight/releases/tag/v0.1.0)
+and point the command at your plugin directory.
 
 ```sh
-python -m pip install .
+python -m pip install https://github.com/jamalstingray/jar-preflight/releases/download/v0.1.0/jar_preflight-0.1.0-py3-none-any.whl
 jar-preflight ./plugins
 jar-preflight --platform bukkit ./plugins
 jar-preflight --json ./plugins > report.json
 ```
+
+To install from a local checkout, run `python -m pip install .` in the repository root.
 
 ## What it checks
 
